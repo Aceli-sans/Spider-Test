@@ -1,0 +1,19 @@
+# 敏感配置（账号、密码、邮箱授权码）
+login_info
+src2/login_info
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+browser_profile/
+src1/
+# 本地测试产物
+msedgedriver.exe
+# PyCharm / IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
